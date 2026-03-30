@@ -2,8 +2,7 @@
 
 ## Student Details
 Name: Himanshu Mathpal  
-Student ID: 24CE-46 
-Roll Number: 2472157  
+Doon University 
 
 ## Project Description
 This project analyzes ICC T20 cricket match data using Python and Pandas.  
